@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Email confirmed — OrlyGolf</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="styles.css?v=4ec261e9">
+</head>
+<body>
+  <header>
+    <div class="wrap"><a class="brand" href="./"><img src="img/icon.png" alt="" width="30" height="30">OrlyGolf</a></div>
+  </header>
+  <main>
+    <div id="ok">
+      <h1>Email confirmed</h1>
+      <p>Go back to OrlyGolf and log in with your email and password.</p>
+    </div>
+    <div id="bad" hidden>
+      <h1>This link no longer works</h1>
+      <p>It has expired or was already used. Go back to OrlyGolf and try to log in with your email and password.</p>
+      <p>Still stuck? Email <a href="mailto:support@orlygolf.com">support@orlygolf.com</a>.</p>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 oraivron.com</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:support@orlygolf.com">support@orlygolf.com</a>
+    </div>
+  </footer>
+  <script>
+    // The sign-in server adds an error to the address when the link is no good.
+    if (/[?#&]error(_code)?=/.test(location.href)) {
+      document.getElementById('ok').hidden = true;
+      document.getElementById('bad').hidden = false;
+      document.title = 'Link no longer works — OrlyGolf';
+    }
+    // Nothing else in the address is used here, so remove it.
+    history.replaceState(null, '', location.pathname);
+  </script>
+</body>
+</html>
