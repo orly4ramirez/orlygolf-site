@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e3b2c">
   <title>OrlyGolf — scoring golf, made simple</title>
-  <meta name="description" content="OrlyGolf: scoring golf, made simple. A paper-style golf scorecard app. Snap or keep your scorecard, track rounds, handicap and stats, play with friends, and ask Caddy O, your AI caddy.">
+  <meta name="description" content="OrlyGolf: scoring golf, made simple. A paper-style golf scorecard app. Score with no signal, scan your paper card, measure your shots and play with friends on one card.">
   <link rel="canonical" href="https://orlygolf.com/">
   <link rel="icon" href="img/icon.png">
-  <link rel="stylesheet" href="styles.css?v=db55f79e">
+  <link rel="stylesheet" href="styles.css?v=4ec261e9">
 </head>
 <body>
   <header>
@@ -15,52 +16,38 @@
       <nav aria-label="Main"><a href="./">The app</a><a href="club/">Club</a><a class="signin" href="club/#/login">Sign in</a></nav></div>
   </header>
   <section class="hero">
-    <div class="wrap">
+    <div class="start">
       <p class="badge"><a href="https://apps.apple.com/app/id6838043025">Now on the App Store</a></p>
-      <h1>Scoring golf, made simple.</h1>
-      <p class="lede">OrlyGolf is a paper-style scorecard for your phone: find your course, score every hole, track your handicap and play with friends.</p>
+      <h1><span aria-hidden="true">⛳</span> Scoring golf, made simple.</h1>
+      <p class="lede">Your golf scorecard, on your phone. Find your course, score every hole, track your handicap and play with friends.</p>
       <p class="actions"><a class="button" href="https://apps.apple.com/app/id6838043025">Get the app</a><a class="button outline" href="club/">OrlyGolf Club for golf clubs</a></p>
     </div>
   </section>
   <main>
     <section class="shots" aria-label="Screenshots">
-      <figure><img src="img/home.jpg" alt="Home screen with Start round, Play with friends, current round and handicap." width="440" height="954" loading="lazy"><figcaption>Start a round</figcaption></figure>
-      <figure><img src="img/scorecard-group.jpg" alt="Scorecard for Beverly Place Golf Club with four players and nine holes of scores." width="440" height="954" loading="lazy"><figcaption>One card for your group</figcaption></figure>
-      <figure><img src="img/leaderboard.jpg" alt="Tournament leaderboard with position, to par, gross and winnings per player." width="440" height="954" loading="lazy"><figcaption>Live tournament leaderboard</figcaption></figure>
-      <figure><img src="img/score-popup.jpg" alt="Score entry pop-up with number buttons over the scorecard." width="440" height="954" loading="lazy"><figcaption>Score hole by hole</figcaption></figure>
-      <figure><img src="img/group-code.jpg" alt="Group code GOLF42 with a QR code to join the shared card." width="440" height="954" loading="lazy"><figcaption>Join with a code or QR</figcaption></figure>
-      <figure><img src="img/skins-nassau.jpg" alt="Skins and Nassau settings and standings with money won and lost." width="440" height="954" loading="lazy"><figcaption>Skins and Nassau</figcaption></figure>
-      <figure><img src="img/tournament.jpg" alt="Tournament sheet showing the code for Saturday Skins Cup." width="440" height="954" loading="lazy"><figcaption>Start a tournament</figcaption></figure>
-      <figure><img src="img/play-with-friends.jpg" alt="Play with friends screen with Group and Tournament sections." width="440" height="954" loading="lazy"><figcaption>Play with friends</figcaption></figure>
-      <figure><img src="img/caddy-o.jpg" alt="Caddy O chat answering how to start a group." width="440" height="954" loading="lazy"><figcaption>Ask Caddy O</figcaption></figure>
-      <figure><img src="img/find-your-course.jpg" alt="Course search results with Full card and Your card tags." width="440" height="954" loading="lazy"><figcaption>Find your course</figcaption></figure>
+      <figure><img src="img/home.jpg" alt="Home screen with Start Round, Continue Round, competitions and My Golf tiles." width="520" height="1131" loading="lazy"><figcaption>Start a round</figcaption></figure>
+      <figure><img src="img/course.jpg" alt="Course search with photo and empty scorecard options." width="520" height="1131" loading="lazy"><figcaption>Find your course</figcaption></figure>
+      <figure><img src="img/scorecard.jpg" alt="Paper-style scorecard with four players, tee yardages and skins." width="520" height="1131" loading="lazy"><figcaption>One card for your group</figcaption></figure>
+      <figure><img src="img/score-entry.jpg" alt="Score entry panel with number buttons." width="520" height="1131" loading="lazy"><figcaption>Score hole by hole</figcaption></figure>
+      <figure><img src="img/measure.jpg" alt="Measure a Shot panel showing 231 yards." width="520" height="1131" loading="lazy"><figcaption>Measure a Shot</figcaption></figure>
+      <figure><img src="img/leaderboard.jpg" alt="Tournament leaderboard with position, to par and winnings." width="520" height="1131" loading="lazy"><figcaption>Live leaderboard</figcaption></figure>
+      <figure><img src="img/competition.jpg" alt="Competition screen with join code box and game types." width="520" height="1131" loading="lazy"><figcaption>Join or start one</figcaption></figure>
+      <figure><img src="img/upload.jpg" alt="Upload Old Scorecard screen with front and back photo buttons." width="520" height="1131" loading="lazy"><figcaption>Add a past round</figcaption></figure>
+      <figure><img src="img/performance.jpg" alt="Performance screen with averages and recent rounds." width="520" height="1131" loading="lazy"><figcaption>Your game</figcaption></figure>
+      <figure><img src="img/caddy-o.jpg" alt="Caddy O chat explaining how to start a group." width="520" height="1131" loading="lazy"><figcaption>Ask Caddy O</figcaption></figure>
     </section>
 
+    <h2 class="divider">What you can do</h2>
     <ul class="features">
-      <li>
-        <strong>Snap or keep your scorecard</strong>
-        Photograph a paper card and we’ll help you fill it in, or start a fresh card and keep score as you play.
-      </li>
-      <li>
-        <strong>Track your rounds</strong>
-        Save your rounds, follow your handicap, and see your stats over time.
-      </li>
-      <li>
-        <strong>Play with friends</strong>
-        Start a group and share one card with up to 6 players. Join with a code or QR.
-      </li>
-      <li>
-        <strong>Tournaments and leaderboards</strong>
-        Run a tournament across groups with one live leaderboard.
-      </li>
-      <li>
-        <strong>Skins and Nassau</strong>
-        Side bets worked out from the scores, with winnings shown next to each player.
-      </li>
-      <li>
-        <strong>Caddy O, your AI caddy</strong>
-        Ask for a club thought, a tip, or a read on how the round is going.
-      </li>
+      <li><span aria-hidden="true">⛳</span><strong>Score like paper</strong>Tap any box to enter a score. OUT, IN, TOTAL, NET and Stableford are worked out for you.</li>
+      <li><span aria-hidden="true">🔎</span><strong>Find your course</strong>Search by name or town. Or photograph the paper card and get it on screen.</li>
+      <li><span aria-hidden="true">📶</span><strong>Works with no signal</strong>Keep scoring and it syncs later. Card reading, new course search and live groups need signal.</li>
+      <li><span aria-hidden="true">👥</span><strong>Play with friends</strong>One shared card for up to 6 players. Join with a 6-letter code or QR.</li>
+      <li><span aria-hidden="true">🏆</span><strong>Competitions</strong>Tournaments with one live leaderboard, a two-team cup, Skins and Nassau, and a recap after the game.</li>
+      <li><span aria-hidden="true">📍</span><strong>Measure a Shot</strong>Mark two spots and see how far you hit it.</li>
+      <li><span aria-hidden="true">📈</span><strong>Your game</strong>Handicap index, round history, stats, personal bests and your record against friends.</li>
+      <li><span aria-hidden="true">⭐</span><strong>Points</strong>Earn points when you upload a scorecard, and send them to a golfer in your game.</li>
+      <li><span aria-hidden="true">🧢</span><strong>Caddy O</strong>Ask for a club or a tip: 10 golf questions a month. Help with the app any time.</li>
     </ul>
 
     <aside class="club-promo">
